@@ -1,5 +1,8 @@
 # McRouterDash
 
+> [!WARNING]
+> Moved repo to [tangled.org](https://tangled.org/viovyx.com/mc-router-dash)
+
 Very simple dashboard that can be used to manage [mc-router](https://github.com/itzg/mc-router) routes via its API.
 
 ## Features
